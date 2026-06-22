@@ -1,34 +1,22 @@
-## 
-## I'm Edward 👋, it's good to see you here.
+## I'm Edward. It's good to see you here.
 
-Software Engineer & Technical Director | Building bridges between creative and technical worlds
+I design substrates —which is one way to say I have a hard time building anything as a one-off. Give me a problem and I prefer to build the *system* underneath it: one architecture that fans out into a dozen surfaces instead of a dozen separate implementations. Lately I've been aiming that at things that don't usually get treated as systems at all — memory, personality, attention.
 
-Previously worked as a Pipeline TD in VFX/film building tools, pipelines, and APIs to give artists fewer headaches while building better assets.
+Currently a software engineer on the production engineering team at Eyeline Studios, building Houdini lighting tools. Before that I built rendering systems for a pixel-art game that don't exist anywhere else. I had to invent things like _spherical sprite coverage_ (sprites of 3D models visible from all angles), _dynamic body morphing_ (yes, in pixel art), full camera freedom (pixel art in rotatable 3D space) — and before that, a USD pipeline connecting Houdini to Unreal more scalable than anything documented at the time.
 
-## About Me
+### What I'm building
 
-From designing jewelry to building Python APIs and React interfaces... I didn't take the short path to becoming a software engineer. My background spans creative disciplines and technical implementation, giving me a unique perspective on problem-solving.
+**Looom** — a unified authoring substrate, and the thing OmniUI grew into. One recursive node model projected through four render modes (display / wysiwyg / control panel / node) out to web, Qt, PDF, slides, and whatever else. The same record can be a card, a dropdown option, a graph node, or a particle in a swarm. My [portfolio site](https://www.jaworenko.design/) is the proving ground — though it's currently held together with tape and not the live view of my site.
 
-## Current Focus
+**Augir** — a game whose main verb is *noticing*. Characters aren't trait bundles, they're histories; one perception system produces every version of who you end up becoming. Same substrate instinct, pointed at personality and attention instead of panels and pixels.
 
-- 🔨 Building [OmniUI](https://github.com/edwardmakesthings/OmniUI) - A flexible widget system bridging desktop and web interfaces
-- 🎨 Developing elegant software architecture with an emphasis on developer experience
-- 🌐 Redesigning my [portfolio website](https://www.jaworenko.design/) using React, TypeScript, Next.js, Three.js, and Tailwind CSS
-- 👨‍🏫 Sharing knowledge about scripting and art with Houdini
+**A local, neurologically modelled AI stack** — local models behind a single gateway, with memory built as an actual first-class subsystem instead of the usual bolted-on afterthought. Same idea one more time: the architecture is the whole point, and here it's pointed at how an agent remembers and gets better.
 
-## What I Bring to the Table
+### _I just instinctively want everything to be nodes_
 
-- 🔄 Bridging technical and creative domains
-- 🧩 Creating intuitive APIs and developer tools
-- 🔍 Finding connections others miss 
-- 🛠️ Building systems that make complex workflows feel intuitive
-- 💡 Applying cross-disciplinary thinking to technical challenges
+It's a bit of a compulsion at this point. Nodes and graphs are how I end up thinking about basically everything — how a person becomes who they are, how memory compounds, what an interface even *is* underneath. The domains keep changing. The approach doesn't: understand it deeply, build it better, leave it usable for whoever shows up next.
 
-## Fun Facts
-
-- I've been known to design 3D printers for fun (Learning a bit about mechanical engineering in the process). 
-- My technical journey started at an art school, not a CS program
-- Playing Vintage Story with my partner is one of my favorite pastimes.
+---
 
 ### Languages and Tools
 
