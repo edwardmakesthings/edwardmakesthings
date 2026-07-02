@@ -1,6 +1,8 @@
-## I'm Edward. It's good to see you here.
+## I'm Edward, It's good to see you here.
 
-I design substrates —which is one way to say I have a hard time building anything as a one-off. Give me a problem and I prefer to build the *system* underneath it: one architecture that fans out into a dozen surfaces instead of a dozen separate implementations. Lately I've been aiming that at things that don't usually get treated as systems at all — memory, personality, attention.
+> *Eat as many em-dashes as you'd like.*
+
+I design substrates — which is a way to say I struggle building anything as a one-off. Give me a problem and I tend towards building the *system* underneath it: one architecture that supports a dozen surfaces instead of a dozen separate implementations. Is this a stress response to needing to rebuild systems over and over again? Maybe. Lately I've been aiming that tendency at things that don't usually get treated as systems at all: memory, personality, attention.
 
 Currently a software engineer on the production engineering team at Eyeline Studios, building Houdini lighting tools. Before that I built rendering systems for a pixel-art game that don't exist anywhere else. I had to invent things like _spherical sprite coverage_ (sprites of 3D models visible from all angles), _dynamic body morphing_ (yes, in pixel art), full camera freedom (pixel art in rotatable 3D space) — and before that, a USD pipeline connecting Houdini to Unreal more scalable than anything documented at the time.
 
