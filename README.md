@@ -1,22 +1,15 @@
-## I'm Edward, It's good to see you here.
+## I'm Edward, I design possibility spaces. 
 
-> *Eat as many em-dashes as you'd like.*
+Or at least, that's the only term that seems to concisely summarize the kinds of projects I enjoy taking on. Meta-tools could be another term, and I'm currently taking that to the ultimate (digital) conclusion: designing a programming system that optimizes for human intent and craft vs trying to make AI code verifiable (though, it does that too). Once I get it to a usable point, I'll be releasing it with the name **Ombeloom**.
 
-I design substrates — which is a way to say I struggle building anything as a one-off. Give me a problem and I tend towards building the *system* underneath it: one architecture that supports a dozen surfaces instead of a dozen separate implementations. Is this a stress response to needing to rebuild systems over and over again? Maybe. Lately I've been aiming that tendency at things that don't usually get treated as systems at all: memory, personality, attention.
+My background has spanned everything from jewellery fabrication, to web design, to building procedural systems. Nature is a constant source of inspiration, even when staring at walls of code.
 
-Currently a software engineer on the production engineering team at Eyeline Studios, building Houdini lighting tools. Before that I built rendering systems for a pixel-art game that don't exist anywhere else. I had to invent things like _spherical sprite coverage_ (sprites of 3D models visible from all angles), _dynamic body morphing_ (yes, in pixel art), full camera freedom (pixel art in rotatable 3D space) — and before that, a USD pipeline connecting Houdini to Unreal more scalable than anything documented at the time.
+I'm currently a software engineer at Eyeline Studios, mostly building tools for lighting and rendering. My specialty is making workflows and tools intuitive enough that people _want_ to use them. Before that I worked on a pixel art game with a fully rotatable 3D camera. Pixel art really does not want you to do that, so I had to invent a lot of the rendering myself. I've also built a USD pipeline between Houdini and Unreal, and taught Houdini and Python at three colleges.
 
-### What I'm building
+If you want to talk about Houdini, tools, or the way lichen grows around a rock, send me a message.
 
-**Ombeloom ** — a unified authoring substrate, and the thing OmniUI grew into. One recursive node model projected through four render modes (display / wysiwyg / control panel / node) out to web, Qt, PDF, slides, and whatever else. The same record can be a card, a dropdown option, a graph node, or a particle in a swarm. My [portfolio site](https://www.jaworenko.design/) is the proving ground — though it's currently held together with tape and not the live view of my site.
-
-**Augir** — a game whose main verb is *noticing*. Characters aren't trait bundles, they're histories; one perception system produces every version of who you end up becoming. Same substrate instinct, pointed at personality and attention instead of panels and pixels.
-
-**A local, neurologically modelled AI stack** — local models behind a single gateway, with memory built as an actual first-class subsystem instead of the usual bolted-on afterthought. Same idea one more time: the architecture is the whole point, and here it's pointed at how an agent remembers and gets better.
-
-### _I just instinctively want everything to be nodes_
-
-It's a bit of a compulsion at this point. Nodes and graphs are how I end up thinking about basically everything — how a person becomes who they are, how memory compounds, what an interface even *is* underneath. The domains keep changing. The approach doesn't: understand it deeply, build it better, leave it usable for whoever shows up next.
+Github: https://github.com/edwardmakesthings
+Website: https://www.jaworenko.design/
 
 ---
 
