@@ -8,7 +8,7 @@ Currently a software engineer on the production engineering team at Eyeline Stud
 
 ### What I'm building
 
-**Looom** — a unified authoring substrate, and the thing OmniUI grew into. One recursive node model projected through four render modes (display / wysiwyg / control panel / node) out to web, Qt, PDF, slides, and whatever else. The same record can be a card, a dropdown option, a graph node, or a particle in a swarm. My [portfolio site](https://www.jaworenko.design/) is the proving ground — though it's currently held together with tape and not the live view of my site.
+**Ombeloom ** — a unified authoring substrate, and the thing OmniUI grew into. One recursive node model projected through four render modes (display / wysiwyg / control panel / node) out to web, Qt, PDF, slides, and whatever else. The same record can be a card, a dropdown option, a graph node, or a particle in a swarm. My [portfolio site](https://www.jaworenko.design/) is the proving ground — though it's currently held together with tape and not the live view of my site.
 
 **Augir** — a game whose main verb is *noticing*. Characters aren't trait bundles, they're histories; one perception system produces every version of who you end up becoming. Same substrate instinct, pointed at personality and attention instead of panels and pixels.
 
